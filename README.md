@@ -4,7 +4,7 @@ A reproducible growth analytics workspace combining campaign performance, conver
 funnels, first-observed purchase cohorts, a randomized A/B experiment and a transparent
 media-budget scenario. Built as an independent portfolio demonstration with **synthetic data only**.
 
-[Live dashboard (after Pages deployment)](https://dutuvalentin16-dev.github.io/marketing-intelligence-platform/) · [Architecture](ARCHITECTURE.md) · [BI import guide](BI_GUIDE.md)
+[Live dashboard](https://dutuvalentin16-dev.github.io/marketing-intelligence-platform/) · [Architecture](ARCHITECTURE.md) · [BI import guide](BI_GUIDE.md)
 
 ## Business questions
 
@@ -72,7 +72,7 @@ python -m playwright install chromium
 python tests/browser_smoke.py
 ```
 
-The 36 Python/API tests cover source reconciliation, scope, cohort censoring, known statistical cases, canonical-only rendering, tamper rejection and read-only API validation. Chromium tests actual generated HTML at desktop and mobile sizes; both themes, all views, filters, CSV/JSON downloads and budget controls are exercised. CI also rebuilds the snapshot, checks drift, builds the Docker API and generates screenshots before the Pages deployment. Configure Pages source to GitHub Actions for a new repository.
+The 36 Python/API tests cover source reconciliation, scope, cohort censoring, known statistical cases, canonical-only rendering, tamper rejection and read-only API validation. Chromium tests actual generated HTML at desktop and mobile sizes; both themes, all views, filters, CSV/JSON downloads and budget controls are exercised. CI also rebuilds the snapshot, checks drift, builds the Docker API and generates screenshots before the Pages deployment. This repository publishes its validated dashboard through GitHub Actions.
 
 ## Limits
 
