@@ -1,0 +1,541 @@
+day,campaign,channel,name,impressions,clicks,spend_cents,sessions,viewed,cart,checkout,purchases,new_buyers,revenue_cents
+2026-01-01,EM-01,Email,Lifecycle email,,,,93,68,19,7,6,6,75015
+2026-01-01,OR-01,Organic,Organic content,,,,193,143,42,17,6,6,74463
+2026-01-01,PS-01,Paid search,Brand search,2028,169,17745,169,134,38,16,7,7,97211
+2026-01-01,PS-02,Paid search,Category search,4575,183,21045,183,132,37,11,3,3,36794
+2026-01-01,SO-01,Paid social,Prospecting,2952,246,15990,246,195,44,16,4,4,60264
+2026-01-01,SO-02,Paid social,Retargeting,1526,109,8720,109,80,32,18,10,10,134089
+2026-01-02,EM-01,Email,Lifecycle email,,,,102,73,26,12,5,4,84228
+2026-01-02,OR-01,Organic,Organic content,,,,175,125,43,16,8,6,100549
+2026-01-02,PS-01,Paid search,Brand search,3135,165,17325,165,125,34,9,4,4,46252
+2026-01-02,PS-02,Paid search,Category search,4833,179,20585,179,139,38,13,1,1,19278
+2026-01-02,SO-01,Paid social,Prospecting,6640,332,21580,332,236,61,19,7,7,91655
+2026-01-02,SO-02,Paid social,Retargeting,1872,104,8320,104,75,19,6,0,0,0
+2026-01-03,EM-01,Email,Lifecycle email,,,,67,48,16,9,2,2,31322
+2026-01-03,OR-01,Organic,Organic content,,,,201,147,37,16,6,6,74557
+2026-01-03,PS-01,Paid search,Brand search,3276,182,19110,182,141,35,14,8,8,96798
+2026-01-03,PS-02,Paid search,Category search,5376,256,29440,256,179,45,24,6,5,57216
+2026-01-03,SO-01,Paid social,Prospecting,4480,320,20800,320,234,50,19,3,2,46452
+2026-01-03,SO-02,Paid social,Retargeting,2825,113,9040,113,89,22,11,5,4,70662
+2026-01-04,EM-01,Email,Lifecycle email,,,,101,80,25,14,6,5,77479
+2026-01-04,OR-01,Organic,Organic content,,,,234,174,58,21,10,10,155740
+2026-01-04,PS-01,Paid search,Brand search,2635,155,16275,155,122,34,12,4,4,60500
+2026-01-04,PS-02,Paid search,Category search,3264,204,23460,204,154,46,19,8,7,103346
+2026-01-04,SO-01,Paid social,Prospecting,7950,265,17225,265,195,45,17,2,1,18829
+2026-01-04,SO-02,Paid social,Retargeting,4002,138,11040,138,110,32,19,7,6,84179
+2026-01-05,EM-01,Email,Lifecycle email,,,,93,65,18,10,5,5,59985
+2026-01-05,OR-01,Organic,Organic content,,,,236,183,55,15,6,6,93731
+2026-01-05,PS-01,Paid search,Brand search,2820,188,19740,188,150,32,12,3,1,48918
+2026-01-05,PS-02,Paid search,Category search,5400,200,23000,200,153,49,29,10,9,127470
+2026-01-05,SO-01,Paid social,Prospecting,5808,264,17160,264,206,53,24,7,7,89281
+2026-01-05,SO-02,Paid social,Retargeting,1391,107,8560,107,82,25,13,4,3,49895
+2026-01-06,EM-01,Email,Lifecycle email,,,,71,43,12,6,3,3,44278
+2026-01-06,OR-01,Organic,Organic content,,,,234,175,52,26,11,10,150201
+2026-01-06,PS-01,Paid search,Brand search,2565,171,17955,171,132,35,17,3,3,51314
+2026-01-06,PS-02,Paid search,Category search,7756,277,31855,277,210,49,20,6,4,106299
+2026-01-06,SO-01,Paid social,Prospecting,4170,278,18070,278,199,47,16,3,3,54425
+2026-01-06,SO-02,Paid social,Retargeting,2800,140,11200,140,100,31,15,5,5,42658
+2026-01-07,EM-01,Email,Lifecycle email,,,,85,56,10,3,0,0,0
+2026-01-07,OR-01,Organic,Organic content,,,,226,156,48,17,9,7,131568
+2026-01-07,PS-01,Paid search,Brand search,2052,171,17955,171,131,36,12,5,5,71456
+2026-01-07,PS-02,Paid search,Category search,4180,220,25300,220,154,35,14,7,7,111017
+2026-01-07,SO-01,Paid social,Prospecting,5964,284,18460,284,206,52,24,2,2,19952
+2026-01-07,SO-02,Paid social,Retargeting,3013,131,10480,131,94,23,10,5,3,81979
+2026-01-08,EM-01,Email,Lifecycle email,,,,68,49,14,6,5,5,64644
+2026-01-08,OR-01,Organic,Organic content,,,,176,130,31,16,2,2,45282
+2026-01-08,PS-01,Paid search,Brand search,2700,135,14175,135,103,24,11,3,3,49623
+2026-01-08,PS-02,Paid search,Category search,3497,269,30935,269,195,48,18,7,6,78403
+2026-01-08,SO-01,Paid social,Prospecting,6090,290,18850,290,208,51,17,6,6,98426
+2026-01-08,SO-02,Paid social,Retargeting,3136,112,8960,112,80,23,5,4,3,29906
+2026-01-09,EM-01,Email,Lifecycle email,,,,97,74,23,14,6,5,94116
+2026-01-09,OR-01,Organic,Organic content,,,,247,182,52,18,6,6,103310
+2026-01-09,PS-01,Paid search,Brand search,3043,179,18795,179,132,53,20,10,7,116732
+2026-01-09,PS-02,Paid search,Category search,3696,264,30360,264,193,51,22,6,5,95071
+2026-01-09,SO-01,Paid social,Prospecting,4680,312,20280,312,244,74,31,8,8,111689
+2026-01-09,SO-02,Paid social,Retargeting,1760,110,8800,110,80,26,10,4,3,44095
+2026-01-10,EM-01,Email,Lifecycle email,,,,101,65,20,7,2,2,18556
+2026-01-10,OR-01,Organic,Organic content,,,,224,166,52,21,7,6,62103
+2026-01-10,PS-01,Paid search,Brand search,4050,135,14175,135,113,27,8,3,2,41645
+2026-01-10,PS-02,Paid search,Category search,3402,243,27945,243,179,58,25,4,4,45820
+2026-01-10,SO-01,Paid social,Prospecting,8540,305,19825,305,233,52,17,5,4,72523
+2026-01-10,SO-02,Paid social,Retargeting,2072,148,11840,148,108,33,9,4,3,47940
+2026-01-11,EM-01,Email,Lifecycle email,,,,95,69,27,10,6,4,101252
+2026-01-11,OR-01,Organic,Organic content,,,,175,140,41,17,9,7,119870
+2026-01-11,PS-01,Paid search,Brand search,2980,149,15645,149,103,26,11,6,5,110936
+2026-01-11,PS-02,Paid search,Category search,3927,187,21505,187,141,33,13,4,4,46020
+2026-01-11,SO-01,Paid social,Prospecting,6555,285,18525,285,205,52,22,5,3,57645
+2026-01-11,SO-02,Paid social,Retargeting,2808,108,8640,108,82,22,6,2,1,19363
+2026-01-12,EM-01,Email,Lifecycle email,,,,96,73,23,12,8,6,112187
+2026-01-12,OR-01,Organic,Organic content,,,,170,116,37,11,4,3,55463
+2026-01-12,PS-01,Paid search,Brand search,1750,125,13125,125,91,29,10,3,3,57753
+2026-01-12,PS-02,Paid search,Category search,4992,208,23920,208,130,38,15,3,3,49093
+2026-01-12,SO-01,Paid social,Prospecting,8160,272,17680,272,198,51,21,3,3,24464
+2026-01-12,SO-02,Paid social,Retargeting,4290,143,11440,143,102,26,11,4,4,66054
+2026-01-13,EM-01,Email,Lifecycle email,,,,87,71,23,11,2,2,26658
+2026-01-13,OR-01,Organic,Organic content,,,,188,128,40,19,5,4,58084
+2026-01-13,PS-01,Paid search,Brand search,4238,163,17115,163,125,34,17,11,9,135470
+2026-01-13,PS-02,Paid search,Category search,5408,208,23920,208,161,42,21,7,3,116377
+2026-01-13,SO-01,Paid social,Prospecting,8073,351,22815,351,263,73,31,6,6,98890
+2026-01-13,SO-02,Paid social,Retargeting,3264,136,10880,136,100,27,10,4,2,63060
+2026-01-14,EM-01,Email,Lifecycle email,,,,79,61,14,7,4,2,66285
+2026-01-14,OR-01,Organic,Organic content,,,,199,138,35,7,2,2,44227
+2026-01-14,PS-01,Paid search,Brand search,3222,179,18795,179,136,45,27,18,15,275757
+2026-01-14,PS-02,Paid search,Category search,3570,210,24150,210,154,43,14,2,1,14618
+2026-01-14,SO-01,Paid social,Prospecting,7018,319,20735,319,242,69,24,3,3,50393
+2026-01-14,SO-02,Paid social,Retargeting,2717,143,11440,143,111,38,17,8,8,108597
+2026-01-15,EM-01,Email,Lifecycle email,,,,94,69,29,13,8,6,119052
+2026-01-15,OR-01,Organic,Organic content,,,,191,157,41,22,11,11,172615
+2026-01-15,PS-01,Paid search,Brand search,1937,149,15645,149,106,30,10,7,5,80679
+2026-01-15,PS-02,Paid search,Category search,4769,251,28865,251,200,70,27,9,7,108830
+2026-01-15,SO-01,Paid social,Prospecting,6732,306,19890,306,235,63,23,6,4,60191
+2026-01-15,SO-02,Paid social,Retargeting,3360,140,11200,140,104,37,19,7,5,93431
+2026-01-16,EM-01,Email,Lifecycle email,,,,78,50,10,6,5,5,93712
+2026-01-16,OR-01,Organic,Organic content,,,,242,181,44,12,5,5,80624
+2026-01-16,PS-01,Paid search,Brand search,3094,182,19110,182,137,43,18,6,6,76159
+2026-01-16,PS-02,Paid search,Category search,5538,213,24495,213,152,48,16,7,5,126086
+2026-01-16,SO-01,Paid social,Prospecting,6345,235,15275,235,165,49,21,5,5,96909
+2026-01-16,SO-02,Paid social,Retargeting,2398,109,8720,109,82,27,12,6,5,79710
+2026-01-17,EM-01,Email,Lifecycle email,,,,79,54,14,6,3,2,46098
+2026-01-17,OR-01,Organic,Organic content,,,,173,119,33,14,3,2,22926
+2026-01-17,PS-01,Paid search,Brand search,2320,145,15225,145,116,30,17,9,7,92268
+2026-01-17,PS-02,Paid search,Category search,4142,218,25070,218,159,45,15,6,6,106202
+2026-01-17,SO-01,Paid social,Prospecting,6188,238,15470,238,166,36,18,5,4,74382
+2026-01-17,SO-02,Paid social,Retargeting,2120,106,8480,106,79,16,6,2,2,21522
+2026-01-18,EM-01,Email,Lifecycle email,,,,72,50,15,9,3,2,35160
+2026-01-18,OR-01,Organic,Organic content,,,,252,187,51,18,7,6,79787
+2026-01-18,PS-01,Paid search,Brand search,2988,166,17430,166,129,33,11,5,5,73380
+2026-01-18,PS-02,Paid search,Category search,4155,277,31855,277,205,54,18,5,3,60520
+2026-01-18,SO-01,Paid social,Prospecting,6578,299,19435,299,226,54,25,5,4,77265
+2026-01-18,SO-02,Paid social,Retargeting,2160,135,10800,135,99,32,12,6,6,93263
+2026-01-19,EM-01,Email,Lifecycle email,,,,95,72,22,16,10,9,171762
+2026-01-19,OR-01,Organic,Organic content,,,,242,177,53,15,5,4,78820
+2026-01-19,PS-01,Paid search,Brand search,1932,161,16905,161,121,26,14,8,7,106799
+2026-01-19,PS-02,Paid search,Category search,5157,191,21965,191,155,33,13,3,1,35790
+2026-01-19,SO-01,Paid social,Prospecting,8040,335,21775,335,261,67,27,9,6,124479
+2026-01-19,SO-02,Paid social,Retargeting,1488,124,9920,124,95,24,13,8,5,97677
+2026-01-20,EM-01,Email,Lifecycle email,,,,74,56,17,6,5,4,65476
+2026-01-20,OR-01,Organic,Organic content,,,,183,127,36,10,6,6,65795
+2026-01-20,PS-01,Paid search,Brand search,3480,174,18270,174,121,33,16,7,7,76313
+2026-01-20,PS-02,Paid search,Category search,3111,183,21045,183,125,34,13,3,3,35369
+2026-01-20,SO-01,Paid social,Prospecting,4369,257,16705,257,185,52,15,3,2,13377
+2026-01-20,SO-02,Paid social,Retargeting,2684,122,9760,122,85,18,9,5,2,55329
+2026-01-21,EM-01,Email,Lifecycle email,,,,85,67,22,12,7,5,109677
+2026-01-21,OR-01,Organic,Organic content,,,,164,117,23,11,5,2,68151
+2026-01-21,PS-01,Paid search,Brand search,4582,158,16590,158,112,30,14,5,4,66364
+2026-01-21,PS-02,Paid search,Category search,4170,278,31970,278,210,55,17,8,5,121749
+2026-01-21,SO-01,Paid social,Prospecting,4336,271,17615,271,193,57,27,8,6,103728
+2026-01-21,SO-02,Paid social,Retargeting,1224,102,8160,102,75,23,11,4,4,30377
+2026-01-22,EM-01,Email,Lifecycle email,,,,86,68,17,8,5,3,69495
+2026-01-22,OR-01,Organic,Organic content,,,,186,132,38,20,9,4,121907
+2026-01-22,PS-01,Paid search,Brand search,4732,182,19110,182,144,45,21,9,8,130586
+2026-01-22,PS-02,Paid search,Category search,5564,214,24610,214,150,41,16,7,3,98735
+2026-01-22,SO-01,Paid social,Prospecting,3948,282,18330,282,209,56,20,4,4,35366
+2026-01-22,SO-02,Paid social,Retargeting,2772,99,7920,99,77,20,6,2,2,14961
+2026-01-23,EM-01,Email,Lifecycle email,,,,83,64,14,7,3,2,46365
+2026-01-23,OR-01,Organic,Organic content,,,,233,164,37,14,3,2,47902
+2026-01-23,PS-01,Paid search,Brand search,2812,148,15540,148,109,33,13,6,3,58781
+2026-01-23,PS-02,Paid search,Category search,6325,253,29095,253,192,50,18,8,5,115199
+2026-01-23,SO-01,Paid social,Prospecting,4290,286,18590,286,214,45,24,4,3,44378
+2026-01-23,SO-02,Paid social,Retargeting,3538,122,9760,122,91,23,12,7,6,100084
+2026-01-24,EM-01,Email,Lifecycle email,,,,79,64,26,17,8,7,115678
+2026-01-24,OR-01,Organic,Organic content,,,,233,174,42,18,8,6,116331
+2026-01-24,PS-01,Paid search,Brand search,2158,166,17430,166,119,34,18,10,8,165398
+2026-01-24,PS-02,Paid search,Category search,5859,279,32085,279,210,66,32,7,5,110835
+2026-01-24,SO-01,Paid social,Prospecting,8428,301,19565,301,219,48,21,5,3,73146
+2026-01-24,SO-02,Paid social,Retargeting,2750,125,10000,125,89,25,8,5,4,63950
+2026-01-25,EM-01,Email,Lifecycle email,,,,81,61,18,9,5,3,56467
+2026-01-25,OR-01,Organic,Organic content,,,,215,161,49,23,11,9,147944
+2026-01-25,PS-01,Paid search,Brand search,3082,134,14070,134,101,43,17,9,7,131095
+2026-01-25,PS-02,Paid search,Category search,4104,216,24840,216,163,39,11,2,2,20533
+2026-01-25,SO-01,Paid social,Prospecting,4056,338,21970,338,256,65,25,6,4,74920
+2026-01-25,SO-02,Paid social,Retargeting,1976,104,8320,104,79,25,12,6,3,111616
+2026-01-26,EM-01,Email,Lifecycle email,,,,73,53,17,8,4,3,84024
+2026-01-26,OR-01,Organic,Organic content,,,,164,129,34,11,6,5,104628
+2026-01-26,PS-01,Paid search,Brand search,3020,151,15855,151,111,24,12,4,4,55253
+2026-01-26,PS-02,Paid search,Category search,4740,237,27255,237,186,43,20,6,5,66983
+2026-01-26,SO-01,Paid social,Prospecting,5094,283,18395,283,213,46,20,6,4,75444
+2026-01-26,SO-02,Paid social,Retargeting,4176,144,11520,144,107,29,13,4,3,71494
+2026-01-27,EM-01,Email,Lifecycle email,,,,81,57,17,6,3,3,31238
+2026-01-27,OR-01,Organic,Organic content,,,,180,134,34,15,8,7,100281
+2026-01-27,PS-01,Paid search,Brand search,2844,158,16590,158,122,42,19,8,6,124073
+2026-01-27,PS-02,Paid search,Category search,4921,259,29785,259,195,47,22,9,8,126834
+2026-01-27,SO-01,Paid social,Prospecting,6210,230,14950,230,163,43,16,3,3,39846
+2026-01-27,SO-02,Paid social,Retargeting,2060,103,8240,103,69,19,7,3,2,54051
+2026-01-28,EM-01,Email,Lifecycle email,,,,78,56,16,6,5,2,73052
+2026-01-28,OR-01,Organic,Organic content,,,,221,164,45,20,10,8,147648
+2026-01-28,PS-01,Paid search,Brand search,2457,189,19845,189,137,41,13,7,4,97947
+2026-01-28,PS-02,Paid search,Category search,3128,184,21160,184,138,37,17,7,4,118295
+2026-01-28,SO-01,Paid social,Prospecting,8580,330,21450,330,239,72,21,3,3,44835
+2026-01-28,SO-02,Paid social,Retargeting,2700,108,8640,108,79,19,8,1,0,23772
+2026-01-29,EM-01,Email,Lifecycle email,,,,73,54,18,12,6,5,113032
+2026-01-29,OR-01,Organic,Organic content,,,,210,162,48,17,6,3,63428
+2026-01-29,PS-01,Paid search,Brand search,4212,156,16380,156,119,34,16,6,4,93748
+2026-01-29,PS-02,Paid search,Category search,4788,252,28980,252,179,43,18,8,6,123784
+2026-01-29,SO-01,Paid social,Prospecting,3796,292,18980,292,207,54,22,7,7,111380
+2026-01-29,SO-02,Paid social,Retargeting,3080,110,8800,110,83,27,10,1,1,15839
+2026-01-30,EM-01,Email,Lifecycle email,,,,88,58,14,7,4,4,46321
+2026-01-30,OR-01,Organic,Organic content,,,,221,160,54,22,13,8,224041
+2026-01-30,PS-01,Paid search,Brand search,2240,140,14700,140,108,43,18,7,3,95394
+2026-01-30,PS-02,Paid search,Category search,6672,278,31970,278,197,49,19,6,4,90290
+2026-01-30,SO-01,Paid social,Prospecting,5933,349,22685,349,258,65,21,3,3,42606
+2026-01-30,SO-02,Paid social,Retargeting,2412,134,10720,134,93,26,14,5,3,53638
+2026-01-31,EM-01,Email,Lifecycle email,,,,73,57,16,7,3,2,43946
+2026-01-31,OR-01,Organic,Organic content,,,,167,116,38,11,5,2,76266
+2026-01-31,PS-01,Paid search,Brand search,4750,190,19950,190,147,43,21,8,5,107548
+2026-01-31,PS-02,Paid search,Category search,6873,237,27255,237,186,51,26,9,8,156566
+2026-01-31,SO-01,Paid social,Prospecting,3354,258,16770,258,187,50,18,2,1,9567
+2026-01-31,SO-02,Paid social,Retargeting,2730,130,10400,130,88,26,8,4,3,65658
+2026-02-01,EM-01,Email,Lifecycle email,,,,69,48,18,10,4,1,75173
+2026-02-01,OR-01,Organic,Organic content,,,,222,152,44,18,6,5,94792
+2026-02-01,PS-01,Paid search,Brand search,4396,157,16485,157,115,36,20,8,5,97060
+2026-02-01,PS-02,Paid search,Category search,4840,242,27830,242,178,49,21,9,3,99901
+2026-02-01,SO-01,Paid social,Prospecting,5304,312,20280,312,219,56,21,3,3,48053
+2026-02-01,SO-02,Paid social,Retargeting,3016,104,8320,104,77,29,12,5,5,68992
+2026-02-02,EM-01,Email,Lifecycle email,,,,73,54,13,7,1,0,18436
+2026-02-02,OR-01,Organic,Organic content,,,,174,129,38,14,3,1,53512
+2026-02-02,PS-01,Paid search,Brand search,3129,149,15645,149,114,26,11,7,6,85058
+2026-02-02,PS-02,Paid search,Category search,2700,225,25875,225,151,48,17,7,1,102214
+2026-02-02,SO-01,Paid social,Prospecting,4432,277,18005,277,202,64,27,9,7,120770
+2026-02-02,SO-02,Paid social,Retargeting,3510,130,10400,130,98,35,18,10,9,110597
+2026-02-03,EM-01,Email,Lifecycle email,,,,101,76,24,10,6,6,84226
+2026-02-03,OR-01,Organic,Organic content,,,,182,122,40,19,9,8,132419
+2026-02-03,PS-01,Paid search,Brand search,4830,161,16905,161,116,33,15,8,4,108022
+2026-02-03,PS-02,Paid search,Category search,3150,225,25875,225,172,54,22,8,7,119008
+2026-02-03,SO-01,Paid social,Prospecting,6532,284,18460,284,217,55,20,1,1,19994
+2026-02-03,SO-02,Paid social,Retargeting,2486,113,9040,113,84,24,8,3,1,41752
+2026-02-04,EM-01,Email,Lifecycle email,,,,68,55,15,7,2,2,47348
+2026-02-04,OR-01,Organic,Organic content,,,,253,180,46,20,8,2,135679
+2026-02-04,PS-01,Paid search,Brand search,2604,186,19530,186,139,35,21,10,5,111114
+2026-02-04,PS-02,Paid search,Category search,5486,211,24265,211,152,34,14,3,3,31585
+2026-02-04,SO-01,Paid social,Prospecting,7182,342,22230,342,243,60,15,8,5,110799
+2026-02-04,SO-02,Paid social,Retargeting,2660,133,10640,133,101,35,15,5,2,47466
+2026-02-05,EM-01,Email,Lifecycle email,,,,90,58,14,10,5,2,67514
+2026-02-05,OR-01,Organic,Organic content,,,,202,152,40,16,6,3,70586
+2026-02-05,PS-01,Paid search,Brand search,2945,155,16275,155,105,42,15,6,5,68302
+2026-02-05,PS-02,Paid search,Category search,4944,206,23690,206,159,50,18,7,4,120370
+2026-02-05,SO-01,Paid social,Prospecting,5130,285,18525,285,217,61,27,6,4,101696
+2026-02-05,SO-02,Paid social,Retargeting,3836,137,10960,137,103,22,6,4,2,55967
+2026-02-06,EM-01,Email,Lifecycle email,,,,84,62,22,8,6,4,61639
+2026-02-06,OR-01,Organic,Organic content,,,,176,125,30,9,2,0,35269
+2026-02-06,PS-01,Paid search,Brand search,2856,136,14280,136,91,24,12,8,6,137189
+2026-02-06,PS-02,Paid search,Category search,3600,200,23000,200,159,34,13,5,4,52288
+2026-02-06,SO-01,Paid social,Prospecting,3012,251,16315,251,178,43,15,2,0,18356
+2026-02-06,SO-02,Paid social,Retargeting,3220,140,11200,140,108,25,10,3,2,55242
+2026-02-07,EM-01,Email,Lifecycle email,,,,82,63,17,6,3,2,49284
+2026-02-07,OR-01,Organic,Organic content,,,,232,168,47,15,6,4,78958
+2026-02-07,PS-01,Paid search,Brand search,4002,174,18270,174,133,43,17,7,4,69719
+2026-02-07,PS-02,Paid search,Category search,5544,252,28980,252,167,39,10,2,2,33649
+2026-02-07,SO-01,Paid social,Prospecting,5780,289,18785,289,219,71,25,7,5,102339
+2026-02-07,SO-02,Paid social,Retargeting,3654,126,10080,126,102,24,7,2,0,22854
+2026-02-08,EM-01,Email,Lifecycle email,,,,73,53,15,5,2,1,31663
+2026-02-08,OR-01,Organic,Organic content,,,,227,168,48,22,8,6,118779
+2026-02-08,PS-01,Paid search,Brand search,4940,190,19950,190,148,42,23,12,8,156741
+2026-02-08,PS-02,Paid search,Category search,5575,223,25645,223,175,46,21,7,4,105624
+2026-02-08,SO-01,Paid social,Prospecting,4720,295,19175,295,218,49,17,6,1,96671
+2026-02-08,SO-02,Paid social,Retargeting,3219,111,8880,111,88,27,7,3,2,44755
+2026-02-09,EM-01,Email,Lifecycle email,,,,77,54,13,11,6,4,71331
+2026-02-09,OR-01,Organic,Organic content,,,,236,174,49,21,6,2,58603
+2026-02-09,PS-01,Paid search,Brand search,2664,148,15540,148,110,36,19,7,7,96140
+2026-02-09,PS-02,Paid search,Category search,3808,224,25760,224,167,55,26,10,9,151853
+2026-02-09,SO-01,Paid social,Prospecting,7266,346,22490,346,257,67,25,1,1,18846
+2026-02-09,SO-02,Paid social,Retargeting,3480,120,9600,120,95,28,14,4,3,39485
+2026-02-10,EM-01,Email,Lifecycle email,,,,89,58,19,10,5,3,66054
+2026-02-10,OR-01,Organic,Organic content,,,,254,191,48,16,10,8,141898
+2026-02-10,PS-01,Paid search,Brand search,4508,161,16905,161,118,41,17,4,3,58229
+2026-02-10,PS-02,Paid search,Category search,3942,219,25185,219,159,45,25,8,5,130477
+2026-02-10,SO-01,Paid social,Prospecting,4641,273,17745,273,201,47,20,9,7,120864
+2026-02-10,SO-02,Paid social,Retargeting,1575,105,8400,105,76,24,10,4,2,53439
+2026-02-11,EM-01,Email,Lifecycle email,,,,94,71,26,13,8,2,118794
+2026-02-11,OR-01,Organic,Organic content,,,,168,132,35,18,7,5,111925
+2026-02-11,PS-01,Paid search,Brand search,3000,150,15750,150,112,34,16,9,3,110686
+2026-02-11,PS-02,Paid search,Category search,5112,213,24495,213,153,36,15,3,2,66538
+2026-02-11,SO-01,Paid social,Prospecting,5778,321,20865,321,242,50,20,4,1,72096
+2026-02-11,SO-02,Paid social,Retargeting,3198,123,9840,123,95,35,14,7,3,115711
+2026-02-12,EM-01,Email,Lifecycle email,,,,83,60,19,6,5,5,68905
+2026-02-12,OR-01,Organic,Organic content,,,,193,151,45,20,14,6,161552
+2026-02-12,PS-01,Paid search,Brand search,3975,159,16695,159,115,32,14,3,2,32271
+2026-02-12,PS-02,Paid search,Category search,3585,239,27485,239,176,45,18,3,1,46838
+2026-02-12,SO-01,Paid social,Prospecting,5660,283,18395,283,192,56,16,4,4,47014
+2026-02-12,SO-02,Paid social,Retargeting,1984,124,9920,124,87,29,10,3,2,33190
+2026-02-13,EM-01,Email,Lifecycle email,,,,79,64,20,9,3,3,47231
+2026-02-13,OR-01,Organic,Organic content,,,,182,145,39,20,3,2,29774
+2026-02-13,PS-01,Paid search,Brand search,4176,144,15120,144,109,23,11,5,4,67433
+2026-02-13,PS-02,Paid search,Category search,2640,220,25300,220,154,33,13,4,3,73554
+2026-02-13,SO-01,Paid social,Prospecting,8260,295,19175,295,222,54,16,5,4,67648
+2026-02-13,SO-02,Paid social,Retargeting,2740,137,10960,137,98,25,12,2,2,30027
+2026-02-14,EM-01,Email,Lifecycle email,,,,101,75,23,13,7,3,75196
+2026-02-14,OR-01,Organic,Organic content,,,,214,167,43,14,8,4,125751
+2026-02-14,PS-01,Paid search,Brand search,4775,191,20055,191,152,43,14,4,3,55952
+2026-02-14,PS-02,Paid search,Category search,6438,222,25530,222,161,43,20,6,3,82657
+2026-02-14,SO-01,Paid social,Prospecting,5282,278,18070,278,204,51,17,4,3,71381
+2026-02-14,SO-02,Paid social,Retargeting,2987,103,8240,103,78,25,14,9,2,89155
+2026-02-15,EM-01,Email,Lifecycle email,,,,99,79,24,12,7,3,79934
+2026-02-15,OR-01,Organic,Organic content,,,,245,184,50,24,7,4,98179
+2026-02-15,PS-01,Paid search,Brand search,3850,154,16170,154,109,28,12,5,3,68984
+2026-02-15,PS-02,Paid search,Category search,4862,221,25415,221,160,52,19,8,6,72023
+2026-02-15,SO-01,Paid social,Prospecting,4035,269,17485,269,198,50,17,4,2,44302
+2026-02-15,SO-02,Paid social,Retargeting,1442,103,8240,103,64,29,14,5,4,68506
+2026-02-16,EM-01,Email,Lifecycle email,,,,93,65,23,12,7,0,98080
+2026-02-16,OR-01,Organic,Organic content,,,,199,153,45,26,10,7,102862
+2026-02-16,PS-01,Paid search,Brand search,3792,158,16590,158,119,37,17,8,5,78879
+2026-02-16,PS-02,Paid search,Category search,3430,245,28175,245,177,51,21,7,4,113503
+2026-02-16,SO-01,Paid social,Prospecting,4408,232,15080,232,175,38,16,6,4,87345
+2026-02-16,SO-02,Paid social,Retargeting,2190,146,11680,146,102,26,10,4,2,62698
+2026-02-17,EM-01,Email,Lifecycle email,,,,99,74,25,12,3,0,53768
+2026-02-17,OR-01,Organic,Organic content,,,,185,127,35,9,3,1,23824
+2026-02-17,PS-01,Paid search,Brand search,4202,191,20055,191,148,36,11,5,4,64743
+2026-02-17,PS-02,Paid search,Category search,7860,262,30130,262,196,38,17,5,4,76386
+2026-02-17,SO-01,Paid social,Prospecting,5520,230,14950,230,178,54,22,2,1,26514
+2026-02-17,SO-02,Paid social,Retargeting,3120,130,10400,130,95,23,9,4,2,65389
+2026-02-18,EM-01,Email,Lifecycle email,,,,87,64,25,11,7,5,105601
+2026-02-18,OR-01,Organic,Organic content,,,,200,146,38,10,2,2,13343
+2026-02-18,PS-01,Paid search,Brand search,3179,187,19635,187,131,24,14,5,3,69170
+2026-02-18,PS-02,Paid search,Category search,5187,273,31395,273,200,68,28,12,9,187557
+2026-02-18,SO-01,Paid social,Prospecting,4845,255,16575,255,203,56,22,5,4,84169
+2026-02-18,SO-02,Paid social,Retargeting,3780,126,10080,126,97,37,17,10,7,117590
+2026-02-19,EM-01,Email,Lifecycle email,,,,99,69,23,14,9,6,132744
+2026-02-19,OR-01,Organic,Organic content,,,,226,166,53,27,13,5,155576
+2026-02-19,PS-01,Paid search,Brand search,2754,153,16065,153,124,39,19,8,4,93954
+2026-02-19,PS-02,Paid search,Category search,6777,251,28865,251,185,46,15,6,4,78075
+2026-02-19,SO-01,Paid social,Prospecting,4016,251,16315,251,193,45,17,4,3,60384
+2026-02-19,SO-02,Paid social,Retargeting,1728,144,11520,144,109,32,13,4,2,55925
+2026-02-20,EM-01,Email,Lifecycle email,,,,96,65,16,7,2,2,19247
+2026-02-20,OR-01,Organic,Organic content,,,,221,166,48,24,9,5,119903
+2026-02-20,PS-01,Paid search,Brand search,2196,183,19215,183,130,47,18,6,4,50408
+2026-02-20,PS-02,Paid search,Category search,3915,261,30015,261,179,51,20,7,5,88731
+2026-02-20,SO-01,Paid social,Prospecting,7560,280,18200,280,221,56,15,4,1,55022
+2026-02-20,SO-02,Paid social,Retargeting,2736,114,9120,114,80,17,6,4,2,77093
+2026-02-21,EM-01,Email,Lifecycle email,,,,73,52,17,9,4,2,63319
+2026-02-21,OR-01,Organic,Organic content,,,,219,172,51,21,3,2,41082
+2026-02-21,PS-01,Paid search,Brand search,5597,193,20265,193,147,52,25,10,6,123595
+2026-02-21,PS-02,Paid search,Category search,4004,182,20930,182,135,42,12,5,2,66397
+2026-02-21,SO-01,Paid social,Prospecting,4811,283,18395,283,195,53,17,4,1,55608
+2026-02-21,SO-02,Paid social,Retargeting,2352,98,7840,98,70,23,13,6,4,61457
+2026-02-22,EM-01,Email,Lifecycle email,,,,102,77,27,11,6,4,61841
+2026-02-22,OR-01,Organic,Organic content,,,,247,180,45,26,8,6,143035
+2026-02-22,PS-01,Paid search,Brand search,2015,155,16275,155,108,25,12,8,5,75130
+2026-02-22,PS-02,Paid search,Category search,3024,189,21735,189,145,38,9,2,1,31922
+2026-02-22,SO-01,Paid social,Prospecting,6840,228,14820,228,162,48,16,3,3,49208
+2026-02-22,SO-02,Paid social,Retargeting,3014,137,10960,137,96,25,15,3,1,42551
+2026-02-23,EM-01,Email,Lifecycle email,,,,97,75,17,7,4,2,35730
+2026-02-23,OR-01,Organic,Organic content,,,,177,138,34,15,6,3,95647
+2026-02-23,PS-01,Paid search,Brand search,1974,141,14805,141,109,30,10,4,3,62674
+2026-02-23,PS-02,Paid search,Category search,2730,195,22425,195,140,29,8,1,1,8768
+2026-02-23,SO-01,Paid social,Prospecting,3458,247,16055,247,184,49,18,9,3,109261
+2026-02-23,SO-02,Paid social,Retargeting,3020,151,12080,151,118,32,15,4,2,59797
+2026-02-24,EM-01,Email,Lifecycle email,,,,78,61,21,10,6,5,91539
+2026-02-24,OR-01,Organic,Organic content,,,,218,156,38,15,9,7,113519
+2026-02-24,PS-01,Paid search,Brand search,2492,178,18690,178,130,38,14,9,7,150886
+2026-02-24,PS-02,Paid search,Category search,3584,224,25760,224,165,45,15,3,2,35024
+2026-02-24,SO-01,Paid social,Prospecting,6258,298,19370,298,234,55,16,4,3,29602
+2026-02-24,SO-02,Paid social,Retargeting,2744,98,7840,98,74,25,10,3,3,50300
+2026-02-25,EM-01,Email,Lifecycle email,,,,95,65,13,9,6,5,74909
+2026-02-25,OR-01,Organic,Organic content,,,,247,177,54,18,9,3,112591
+2026-02-25,PS-01,Paid search,Brand search,4966,191,20055,191,142,44,14,2,1,27346
+2026-02-25,PS-02,Paid search,Category search,5290,230,26450,230,156,56,27,15,9,223655
+2026-02-25,SO-01,Paid social,Prospecting,4176,348,22620,348,256,60,23,4,3,43989
+2026-02-25,SO-02,Paid social,Retargeting,1988,142,11360,142,106,33,12,7,4,98994
+2026-02-26,EM-01,Email,Lifecycle email,,,,68,51,20,11,8,7,119469
+2026-02-26,OR-01,Organic,Organic content,,,,219,161,35,14,5,2,67481
+2026-02-26,PS-01,Paid search,Brand search,2502,139,14595,139,107,24,9,5,4,74202
+2026-02-26,PS-02,Paid search,Category search,2821,217,24955,217,156,35,10,7,3,86478
+2026-02-26,SO-01,Paid social,Prospecting,7750,310,20150,310,230,70,22,7,3,115012
+2026-02-26,SO-02,Paid social,Retargeting,3750,125,10000,125,87,27,13,8,7,103849
+2026-02-27,EM-01,Email,Lifecycle email,,,,98,76,14,6,4,2,72861
+2026-02-27,OR-01,Organic,Organic content,,,,192,138,34,17,5,4,78827
+2026-02-27,PS-01,Paid search,Brand search,3116,164,17220,164,139,41,17,7,5,73279
+2026-02-27,PS-02,Paid search,Category search,7252,259,29785,259,194,53,19,5,2,53092
+2026-02-27,SO-01,Paid social,Prospecting,3224,248,16120,248,187,47,15,5,4,60822
+2026-02-27,SO-02,Paid social,Retargeting,2992,136,10880,136,108,38,22,9,5,140705
+2026-02-28,EM-01,Email,Lifecycle email,,,,91,72,24,8,5,2,67966
+2026-02-28,OR-01,Organic,Organic content,,,,229,166,58,16,7,4,90174
+2026-02-28,PS-01,Paid search,Brand search,2301,177,18585,177,127,34,18,7,5,103282
+2026-02-28,PS-02,Paid search,Category search,2522,194,22310,194,143,31,12,4,2,81659
+2026-02-28,SO-01,Paid social,Prospecting,3809,293,19045,293,214,60,24,6,3,66454
+2026-02-28,SO-02,Paid social,Retargeting,2882,131,10480,131,103,32,13,8,3,103600
+2026-03-01,EM-01,Email,Lifecycle email,,,,101,74,23,13,5,3,78816
+2026-03-01,OR-01,Organic,Organic content,,,,219,155,43,18,11,6,124773
+2026-03-01,PS-01,Paid search,Brand search,2820,141,14805,141,96,20,10,3,0,62550
+2026-03-01,PS-02,Paid search,Category search,5712,204,23460,204,158,42,9,4,1,58090
+2026-03-01,SO-01,Paid social,Prospecting,7337,253,16445,253,193,53,21,4,3,53522
+2026-03-01,SO-02,Paid social,Retargeting,2280,114,9120,114,78,26,10,5,3,70371
+2026-03-02,EM-01,Email,Lifecycle email,,,,71,52,20,10,2,2,39391
+2026-03-02,OR-01,Organic,Organic content,,,,165,129,40,21,5,3,61158
+2026-03-02,PS-01,Paid search,Brand search,2431,187,19635,187,142,47,19,9,6,109018
+2026-03-02,PS-02,Paid search,Category search,4968,207,23805,207,142,36,9,3,2,66504
+2026-03-02,SO-01,Paid social,Prospecting,6264,261,16965,261,191,35,8,4,2,25616
+2026-03-02,SO-02,Paid social,Retargeting,1512,108,8640,108,81,24,14,8,3,98135
+2026-03-03,EM-01,Email,Lifecycle email,,,,88,65,24,12,7,5,108831
+2026-03-03,OR-01,Organic,Organic content,,,,202,150,50,24,9,6,155259
+2026-03-03,PS-01,Paid search,Brand search,2688,128,13440,128,102,29,10,4,2,25239
+2026-03-03,PS-02,Paid search,Category search,3192,228,26220,228,162,48,27,11,6,119859
+2026-03-03,SO-01,Paid social,Prospecting,6561,243,15795,243,174,52,18,5,3,80340
+2026-03-03,SO-02,Paid social,Retargeting,2400,150,12000,150,106,29,13,5,1,85713
+2026-03-04,EM-01,Email,Lifecycle email,,,,81,55,22,11,6,3,56454
+2026-03-04,OR-01,Organic,Organic content,,,,241,177,50,24,10,5,132122
+2026-03-04,PS-01,Paid search,Brand search,2268,189,19845,189,148,41,13,8,5,88369
+2026-03-04,PS-02,Paid search,Category search,4200,280,32200,280,211,62,22,8,5,149668
+2026-03-04,SO-01,Paid social,Prospecting,4640,232,15080,232,170,38,18,1,0,6000
+2026-03-04,SO-02,Paid social,Retargeting,1414,101,8080,101,81,25,9,5,5,76783
+2026-03-05,EM-01,Email,Lifecycle email,,,,76,59,23,9,7,6,96877
+2026-03-05,OR-01,Organic,Organic content,,,,226,169,39,22,12,7,193009
+2026-03-05,PS-01,Paid search,Brand search,3168,144,15120,144,99,29,13,7,5,74165
+2026-03-05,PS-02,Paid search,Category search,5025,201,23115,201,154,34,15,7,2,78800
+2026-03-05,SO-01,Paid social,Prospecting,8918,343,22295,343,263,54,21,4,3,62167
+2026-03-05,SO-02,Paid social,Retargeting,2940,98,7840,98,74,29,9,4,3,46691
+2026-03-06,EM-01,Email,Lifecycle email,,,,90,70,19,5,2,2,22065
+2026-03-06,OR-01,Organic,Organic content,,,,250,180,53,23,8,3,102644
+2026-03-06,PS-01,Paid search,Brand search,3168,144,15120,144,109,39,12,6,3,86752
+2026-03-06,PS-02,Paid search,Category search,8120,280,32200,280,209,64,26,8,5,124140
+2026-03-06,SO-01,Paid social,Prospecting,5423,319,20735,319,232,59,24,7,5,97535
+2026-03-06,SO-02,Paid social,Retargeting,3120,104,8320,104,70,15,7,0,0,0
+2026-03-07,EM-01,Email,Lifecycle email,,,,101,76,21,9,6,2,84467
+2026-03-07,OR-01,Organic,Organic content,,,,205,151,41,22,5,3,59302
+2026-03-07,PS-01,Paid search,Brand search,3795,165,17325,165,123,28,8,3,1,48184
+2026-03-07,PS-02,Paid search,Category search,5727,249,28635,249,184,36,17,6,3,78490
+2026-03-07,SO-01,Paid social,Prospecting,7300,292,18980,292,219,63,24,5,2,57982
+2026-03-07,SO-02,Paid social,Retargeting,2052,108,8640,108,83,19,3,2,1,20251
+2026-03-08,EM-01,Email,Lifecycle email,,,,94,70,24,13,1,0,12705
+2026-03-08,OR-01,Organic,Organic content,,,,223,171,49,22,7,3,105158
+2026-03-08,PS-01,Paid search,Brand search,3979,173,18165,173,131,44,19,8,5,97573
+2026-03-08,PS-02,Paid search,Category search,5359,233,26795,233,178,58,19,7,4,66161
+2026-03-08,SO-01,Paid social,Prospecting,4242,303,19695,303,214,63,24,4,2,77358
+2026-03-08,SO-02,Paid social,Retargeting,1890,135,10800,135,104,34,22,8,3,90316
+2026-03-09,EM-01,Email,Lifecycle email,,,,67,50,8,4,2,2,45378
+2026-03-09,OR-01,Organic,Organic content,,,,239,170,46,25,11,6,163224
+2026-03-09,PS-01,Paid search,Brand search,1778,127,13335,127,94,25,9,4,3,60896
+2026-03-09,PS-02,Paid search,Category search,4922,214,24610,214,165,51,21,10,5,152691
+2026-03-09,SO-01,Paid social,Prospecting,7395,255,16575,255,189,56,23,6,3,85962
+2026-03-09,SO-02,Paid social,Retargeting,2272,142,11360,142,114,35,16,6,4,58285
+2026-03-10,EM-01,Email,Lifecycle email,,,,94,79,28,16,5,3,87390
+2026-03-10,OR-01,Organic,Organic content,,,,181,141,36,18,5,2,55898
+2026-03-10,PS-01,Paid search,Brand search,3848,148,15540,148,109,29,15,7,6,94183
+2026-03-10,PS-02,Paid search,Category search,3876,204,23460,204,158,49,19,4,3,60269
+2026-03-10,SO-01,Paid social,Prospecting,8343,309,20085,309,226,48,21,7,3,92462
+2026-03-10,SO-02,Paid social,Retargeting,2622,114,9120,114,90,29,13,9,5,143945
+2026-03-11,EM-01,Email,Lifecycle email,,,,98,68,20,9,4,2,41587
+2026-03-11,OR-01,Organic,Organic content,,,,214,160,53,31,10,6,116421
+2026-03-11,PS-01,Paid search,Brand search,4592,164,17220,164,123,33,11,4,1,62048
+2026-03-11,PS-02,Paid search,Category search,6993,259,29785,259,196,49,19,8,6,104414
+2026-03-11,SO-01,Paid social,Prospecting,5850,234,15210,234,172,37,18,3,2,31627
+2026-03-11,SO-02,Paid social,Retargeting,3330,111,8880,111,80,25,13,5,1,59510
+2026-03-12,EM-01,Email,Lifecycle email,,,,86,57,13,9,3,2,36912
+2026-03-12,OR-01,Organic,Organic content,,,,179,139,40,12,4,3,45535
+2026-03-12,PS-01,Paid search,Brand search,2249,173,18165,173,131,34,18,5,3,66389
+2026-03-12,PS-02,Paid search,Category search,2508,209,24035,209,143,35,16,6,3,69013
+2026-03-12,SO-01,Paid social,Prospecting,3000,250,16250,250,181,45,15,5,4,67361
+2026-03-12,SO-02,Paid social,Retargeting,2574,117,9360,117,88,28,17,4,2,44564
+2026-03-13,EM-01,Email,Lifecycle email,,,,72,49,16,7,2,0,27804
+2026-03-13,OR-01,Organic,Organic content,,,,176,136,42,14,8,3,65881
+2026-03-13,PS-01,Paid search,Brand search,4536,189,19845,189,138,42,26,5,4,64795
+2026-03-13,PS-02,Paid search,Category search,7470,249,28635,249,183,56,18,6,3,49629
+2026-03-13,SO-01,Paid social,Prospecting,7245,315,20475,315,227,63,31,8,5,83173
+2026-03-13,SO-02,Paid social,Retargeting,2006,118,9440,118,89,31,11,7,5,83643
+2026-03-14,EM-01,Email,Lifecycle email,,,,92,61,27,18,12,9,156068
+2026-03-14,OR-01,Organic,Organic content,,,,231,181,56,21,8,4,94813
+2026-03-14,PS-01,Paid search,Brand search,3300,132,13860,132,91,26,13,6,6,71157
+2026-03-14,PS-02,Paid search,Category search,5760,240,27600,240,184,58,23,11,7,168120
+2026-03-14,SO-01,Paid social,Prospecting,6446,293,19045,293,204,54,19,4,3,51085
+2026-03-14,SO-02,Paid social,Retargeting,2574,143,11440,143,118,35,13,5,3,61162
+2026-03-15,EM-01,Email,Lifecycle email,,,,72,51,18,5,5,1,45401
+2026-03-15,OR-01,Organic,Organic content,,,,190,147,37,14,2,0,26202
+2026-03-15,PS-01,Paid search,Brand search,3097,163,17115,163,124,33,16,6,4,91807
+2026-03-15,PS-02,Paid search,Category search,4230,235,27025,235,181,46,20,12,8,155129
+2026-03-15,SO-01,Paid social,Prospecting,8758,302,19630,302,217,63,22,5,1,73260
+2026-03-15,SO-02,Paid social,Retargeting,2541,121,9680,121,89,21,12,5,5,49042
+2026-03-16,EM-01,Email,Lifecycle email,,,,88,62,21,11,6,2,82532
+2026-03-16,OR-01,Organic,Organic content,,,,171,118,41,19,3,1,16440
+2026-03-16,PS-01,Paid search,Brand search,5010,167,17535,167,119,38,17,11,5,171786
+2026-03-16,PS-02,Paid search,Category search,6432,268,30820,268,186,51,18,5,2,85918
+2026-03-16,SO-01,Paid social,Prospecting,3640,260,16900,260,190,57,18,3,2,34753
+2026-03-16,SO-02,Paid social,Retargeting,2520,126,10080,126,97,24,9,0,0,0
+2026-03-17,EM-01,Email,Lifecycle email,,,,70,52,17,10,5,3,59837
+2026-03-17,OR-01,Organic,Organic content,,,,175,121,33,14,5,3,90910
+2026-03-17,PS-01,Paid search,Brand search,2835,135,14175,135,98,34,12,5,2,55152
+2026-03-17,PS-02,Paid search,Category search,4896,204,23460,204,156,43,23,10,6,92959
+2026-03-17,SO-01,Paid social,Prospecting,6396,246,15990,246,176,45,19,6,6,92083
+2026-03-17,SO-02,Paid social,Retargeting,1378,106,8480,106,79,16,10,3,1,27909
+2026-03-18,EM-01,Email,Lifecycle email,,,,96,62,19,9,5,1,50077
+2026-03-18,OR-01,Organic,Organic content,,,,213,153,35,17,8,3,126490
+2026-03-18,PS-01,Paid search,Brand search,4186,161,16905,161,117,35,18,8,2,106505
+2026-03-18,PS-02,Paid search,Category search,3024,252,28980,252,184,51,16,2,1,33320
+2026-03-18,SO-01,Paid social,Prospecting,9126,351,22815,351,250,63,17,4,2,61336
+2026-03-18,SO-02,Paid social,Retargeting,4050,135,10800,135,105,17,9,3,0,46761
+2026-03-19,EM-01,Email,Lifecycle email,,,,83,64,19,9,5,1,63849
+2026-03-19,OR-01,Organic,Organic content,,,,173,116,29,15,3,2,20069
+2026-03-19,PS-01,Paid search,Brand search,3297,157,16485,157,124,41,19,6,2,88637
+2026-03-19,PS-02,Paid search,Category search,5390,245,28175,245,165,43,14,6,1,80658
+2026-03-19,SO-01,Paid social,Prospecting,4860,243,15795,243,177,46,17,6,3,87405
+2026-03-19,SO-02,Paid social,Retargeting,1938,102,8160,102,75,22,8,3,2,38254
+2026-03-20,EM-01,Email,Lifecycle email,,,,78,59,18,9,4,3,55373
+2026-03-20,OR-01,Organic,Organic content,,,,221,167,57,26,10,3,139548
+2026-03-20,PS-01,Paid search,Brand search,2772,126,13230,126,96,25,7,1,0,8683
+2026-03-20,PS-02,Paid search,Category search,4050,270,31050,270,199,53,17,7,4,89074
+2026-03-20,SO-01,Paid social,Prospecting,8790,293,19045,293,213,58,20,6,3,95015
+2026-03-20,SO-02,Paid social,Retargeting,3575,143,11440,143,107,28,15,6,4,84400
+2026-03-21,EM-01,Email,Lifecycle email,,,,78,63,16,10,3,2,43926
+2026-03-21,OR-01,Organic,Organic content,,,,169,125,34,13,5,2,59598
+2026-03-21,PS-01,Paid search,Brand search,5044,194,20370,194,144,41,18,6,3,62040
+2026-03-21,PS-02,Paid search,Category search,2724,227,26105,227,165,48,18,7,4,64322
+2026-03-21,SO-01,Paid social,Prospecting,3792,237,15405,237,190,55,15,3,2,50325
+2026-03-21,SO-02,Paid social,Retargeting,2904,121,9680,121,91,27,12,4,2,61716
+2026-03-22,EM-01,Email,Lifecycle email,,,,101,74,19,7,4,3,48525
+2026-03-22,OR-01,Organic,Organic content,,,,210,171,49,21,9,3,113350
+2026-03-22,PS-01,Paid search,Brand search,4680,180,18900,180,122,33,15,6,2,63712
+2026-03-22,PS-02,Paid search,Category search,3237,249,28635,249,183,57,16,7,5,118793
+2026-03-22,SO-01,Paid social,Prospecting,3300,275,17875,275,204,47,15,3,2,44742
+2026-03-22,SO-02,Paid social,Retargeting,3393,117,9360,117,84,33,13,5,1,74845
+2026-03-23,EM-01,Email,Lifecycle email,,,,73,59,15,9,7,6,83900
+2026-03-23,OR-01,Organic,Organic content,,,,219,172,59,15,6,3,89307
+2026-03-23,PS-01,Paid search,Brand search,4050,135,14175,135,98,29,10,4,0,67830
+2026-03-23,PS-02,Paid search,Category search,5750,250,28750,250,186,53,16,5,2,33317
+2026-03-23,SO-01,Paid social,Prospecting,4600,230,14950,230,176,47,25,10,3,127617
+2026-03-23,SO-02,Paid social,Retargeting,2871,99,7920,99,68,16,7,2,2,17124
+2026-03-24,EM-01,Email,Lifecycle email,,,,80,58,24,7,3,1,57353
+2026-03-24,OR-01,Organic,Organic content,,,,238,177,46,17,5,2,59648
+2026-03-24,PS-01,Paid search,Brand search,4293,159,16695,159,115,28,9,2,2,25555
+2026-03-24,PS-02,Paid search,Category search,3094,238,27370,238,181,63,31,13,7,180700
+2026-03-24,SO-01,Paid social,Prospecting,6012,334,21710,334,251,61,23,5,3,81293
+2026-03-24,SO-02,Paid social,Retargeting,2356,124,9920,124,87,25,8,3,1,40907
+2026-03-25,EM-01,Email,Lifecycle email,,,,84,69,20,11,5,3,56005
+2026-03-25,OR-01,Organic,Organic content,,,,237,174,51,20,6,4,72641
+2026-03-25,PS-01,Paid search,Brand search,3780,180,18900,180,130,38,14,7,3,114970
+2026-03-25,PS-02,Paid search,Category search,4352,256,29440,256,190,40,17,3,3,50866
+2026-03-25,SO-01,Paid social,Prospecting,4160,320,20800,320,248,63,24,10,7,88457
+2026-03-25,SO-02,Paid social,Retargeting,3600,150,12000,150,104,24,11,4,3,48777
+2026-03-26,EM-01,Email,Lifecycle email,,,,80,54,23,11,4,3,73302
+2026-03-26,OR-01,Organic,Organic content,,,,243,184,64,32,15,7,187799
+2026-03-26,PS-01,Paid search,Brand search,2704,169,17745,169,126,35,13,6,3,87399
+2026-03-26,PS-02,Paid search,Category search,5420,271,31165,271,200,52,20,6,3,64680
+2026-03-26,SO-01,Paid social,Prospecting,5364,298,19370,298,227,61,23,4,3,40643
+2026-03-26,SO-02,Paid social,Retargeting,2242,118,9440,118,81,19,6,3,2,55573
+2026-03-27,EM-01,Email,Lifecycle email,,,,76,49,16,5,2,1,25666
+2026-03-27,OR-01,Organic,Organic content,,,,229,165,45,16,9,6,105737
+2026-03-27,PS-01,Paid search,Brand search,4575,183,19215,183,132,30,11,6,4,107561
+2026-03-27,PS-02,Paid search,Category search,6325,275,31625,275,191,59,22,7,3,84035
+2026-03-27,SO-01,Paid social,Prospecting,7238,329,21385,329,236,67,27,7,4,103668
+2026-03-27,SO-02,Paid social,Retargeting,2806,122,9760,122,90,32,12,5,1,80480
+2026-03-28,EM-01,Email,Lifecycle email,,,,68,49,13,5,1,1,15736
+2026-03-28,OR-01,Organic,Organic content,,,,226,175,51,26,7,3,93436
+2026-03-28,PS-01,Paid search,Brand search,2249,173,18165,173,120,32,15,6,3,63686
+2026-03-28,PS-02,Paid search,Category search,3090,206,23690,206,147,45,13,2,1,21975
+2026-03-28,SO-01,Paid social,Prospecting,6573,313,20345,313,226,64,24,3,1,28745
+2026-03-28,SO-02,Paid social,Retargeting,2070,115,9200,115,85,29,13,5,1,72673
+2026-03-29,EM-01,Email,Lifecycle email,,,,69,50,23,14,6,0,82261
+2026-03-29,OR-01,Organic,Organic content,,,,221,148,44,22,8,2,154289
+2026-03-29,PS-01,Paid search,Brand search,3894,177,18585,177,131,34,15,8,6,94007
+2026-03-29,PS-02,Paid search,Category search,6049,263,30245,263,204,57,21,5,2,65244
+2026-03-29,SO-01,Paid social,Prospecting,4116,294,19110,294,225,48,16,3,1,48113
+2026-03-29,SO-02,Paid social,Retargeting,4200,140,11200,140,111,29,15,5,1,73287
+2026-03-30,EM-01,Email,Lifecycle email,,,,82,61,24,12,10,4,120037
+2026-03-30,OR-01,Organic,Organic content,,,,226,172,46,21,7,4,102697
+2026-03-30,PS-01,Paid search,Brand search,4239,157,16485,157,118,35,18,9,5,103505
+2026-03-30,PS-02,Paid search,Category search,4437,261,30015,261,168,37,11,4,1,51559
+2026-03-30,SO-01,Paid social,Prospecting,6448,248,16120,248,180,55,22,9,6,117810
+2026-03-30,SO-02,Paid social,Retargeting,3344,152,12160,152,118,30,17,6,4,50136
+2026-03-31,EM-01,Email,Lifecycle email,,,,87,61,19,6,2,0,14147
+2026-03-31,OR-01,Organic,Organic content,,,,198,133,39,16,8,2,122891
+2026-03-31,PS-01,Paid search,Brand search,3828,132,13860,132,88,29,14,8,4,120002
+2026-03-31,PS-02,Paid search,Category search,4180,209,24035,209,151,43,18,6,4,69771
+2026-03-31,SO-01,Paid social,Prospecting,5838,278,18070,278,196,57,16,5,3,48824
+2026-03-31,SO-02,Paid social,Retargeting,3146,143,11440,143,100,24,12,4,4,59281
